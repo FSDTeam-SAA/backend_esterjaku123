@@ -47,4 +47,8 @@ public/uploads/
 
 # Docker
 docker-compose.override.yml
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
